@@ -1,0 +1,12 @@
+{
+  "name": "com.omeletteak.sleeve-slider",
+  "displayName": "SleeveSlider",
+  "version": "0.1.0",
+  "unity": "2022.3",
+  "description": "オフショルダーの上着などの袖が、腕の上げ下げに合わせて腕に沿ってすべるようにする VRChat アバター用エディタ拡張。PhysBone と VRC Constraint だけで動作します。",
+  "author": { "name": "omeletteak", "url": "https://github.com/omeletteak" },
+  "license": "MIT",
+  "vpmDependencies": { "com.vrchat.avatars": ">=3.7.0" },
+  "legacyFolders": {},
+  "legacyFiles": {}
+}
